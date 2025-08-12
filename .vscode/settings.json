@@ -18,5 +18,6 @@
   "markdown-preview-enhanced.usePandocParser": false,
   "markdown.extension.toc.orderedList": true,
   "markdown.extension.toc.levels": "2..6",
+  "files.maxMemoryForLargeFilesMB": 16
 
 }
